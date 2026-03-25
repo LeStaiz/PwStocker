@@ -1,0 +1,83 @@
+STARTING THE LOCAL SERVER
+
+WINDOWS/MACOS :
+1- Install Python (if you don't have it already)
+
+Check:  
+python --version
+python3 --version
+
+If you see this message:
+python 3.10 (or newer) ✓ Good to go!
+
+
+Else: Go to: https://www.python.org/downloads/ and follow installation steps.
+
+Once downloaded, retry the command above, or restart the process if there's an error.
+
+2- Open your CMD
+- Windows shortcut: WIN+R then `cmd`
+- MacOS shortcut: Applications > Utilities > Terminal
+
+3- Type this first command in CMD:
+cd /d [your path]  (WINDOWS)
+cd [your path]     (MACOS)
+Replace `[your path]` with your actual file path*
+
+4- Press **ENTER**, then type the second command:
+python -m http.server 5500
+(You can choose another port, 5500 is my personal preference but any port works.)
+
+5- If you see this message:
+Serving HTTP on :: port 5500 (http://[::]:5500/)...
+
+🎉 CONGRATULATIONS! Your server is already running!
+⚠️ Don't close the CMD window while the server needs to stay active.
+
+
+6- To access your site:
+
+Open a browser and go to:
+http://localhost:5500  or
+http://127.0.0.1:5500
+
+If the interface appears: Well done! Everything is set, you can use the password manager.
+
+=============================================================================================
+
+LINUX :
+
+Open your terminal (bash/command line)
+
+Pre-installation:
+bash
+sudo apt update
+sudo apt install python3 python3-pip -y
+
+
+3- Type this command in the bash:
+ cd [your path]
+
+
+4- Press ENTER, then type:
+bash
+python -m http.server 5500
+You can choose another port, 5500 is my personal preference but any port works.
+
+5- If you see this message:
+
+Serving HTTP on 0.0.0.0 port 5500...
+127.0.0.1 -- [date] "GET /PwStock.html HTTP/1.1" 200
+
+
+🎉 CONGRATULATIONS! Your server is already running!
+⚠️ NOTE: Don't close the terminal while the server needs to stay active.
+
+
+6- To access your site:
+
+Open a browser and go to:
+http://localhost:5500  or
+http://127.0.0.1:5500
+
+If the interface appears: Well done! Everything is set, you can use the password manager.
